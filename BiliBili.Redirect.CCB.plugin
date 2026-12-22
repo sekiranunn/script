@@ -1,0 +1,299 @@
+#!name = 📺 BiliBili · Redirect × CCB
+#!desc = 港澳台、国际版与大陆 PCDN · CCB 25 组 / 360 个节点。\n在 Loon 插件参数中选源，配置来源选 Argument。普通直连视频不变。
+#!openUrl = http://boxjs.com/#/app/BiliBili.Redirect
+#!author = VirgilClyne[https://github.com/VirgilClyne]
+#!homepage = https://biliverse.github.io/guide/redirect
+#!icon = https://github.com/Biliverse/Redirect/raw/main/src/assets/icon_rounded.png
+#!tag = BiliBili,CCB
+#!system = iOS,iPadOS,macOS,tvOS
+#!date = 2026-12-23
+#!version = 0.2.25-ccb.1
+#!system_version = 15
+
+# 非官方修改：以 CCB 节点替换三个列表。交由原脚本一次分流，防止目标域名被再次改写。
+# Unofficial adaptation: three CCB lists; route once in the original script to avoid re-matching a target.
+
+[Argument]
+Host.OverseaVideo = select,"upos-sz-mirror08c.bilivideo.com","cn-bj-cc-03-14.bilivideo.com","cn-bj-cc-03-17.bilivideo.com","cn-bj-fx-01-04.bilivideo.com","cn-bj-fx-01-05.bilivideo.com","cn-bj-se-01-05.bilivideo.com","cn-sh-ct-01-01.bilivideo.com","cn-sh-ct-01-06.bilivideo.com","cn-sh-ct-01-13.bilivideo.com","cn-sh-ct-01-15.bilivideo.com","cn-sh-ct-01-23.bilivideo.com","cn-sh-ct-01-24.bilivideo.com","cn-sh-ct-01-35.bilivideo.com","cn-sh-ct-01-36.bilivideo.com","cn-sh-office-bcache-01.bilivideo.com","cn-gddg-ccc-01-01.bilivideo.com","cn-gddg-cm-01-06.bilivideo.com","cn-gddg-ct-01-10.bilivideo.com","cn-gddg-ct-01-11.bilivideo.com","cn-gddg-ct-01-12.bilivideo.com","cn-gddg-ct-01-13.bilivideo.com","cn-gddg-ct-01-15.bilivideo.com","cn-gddg-ct-01-17.bilivideo.com","cn-gddg-ct-01-18.bilivideo.com","cn-gddg-ct-01-21.bilivideo.com","cn-gddg-ct-01-24.bilivideo.com","cn-gddg-cu-01-04.bilivideo.com","cn-gddg-cu-01-06.bilivideo.com","cn-gddg-cu-01-07.bilivideo.com","cn-gdfs-cc-02-02.bilivideo.com","cn-gdfs-cc-02-06.bilivideo.com","cn-gdfs-cc-02-07.bilivideo.com","cn-gdfs-cc-02-18.bilivideo.com","cn-gdfs-ct-01-01.bilivideo.com","cn-gdfs-ct-01-04.bilivideo.com","cn-gdfs-ct-01-05.bilivideo.com","cn-gdfs-ct-01-06.bilivideo.com","cn-gdfs-ct-01-07.bilivideo.com","cn-gdfs-ct-01-08.bilivideo.com","cn-gdfs-ct-01-09.bilivideo.com","cn-gdfs-ct-01-10.bilivideo.com","cn-gdfs-ct-01-12.bilivideo.com","cn-gdfs-ct-01-13.bilivideo.com","cn-gdfs-ct-01-14.bilivideo.com","cn-gdfs-ct-01-16.bilivideo.com","cn-gdfs-ct-01-17.bilivideo.com","cn-gdfs-ct-01-18.bilivideo.com","cn-gdfs-ct-01-19.bilivideo.com","cn-gdfs-ct-01-21.bilivideo.com","cn-gdfs-ct-01-22.bilivideo.com","cn-gdgz-cm-01-02.bilivideo.com","cn-gdgz-cm-01-10.bilivideo.com","cn-gdgz-fx-01-01.bilivideo.com","cn-gdgz-fx-01-02.bilivideo.com","cn-gdgz-fx-01-03.bilivideo.com","cn-gdgz-fx-01-04.bilivideo.com","cn-gdgz-fx-01-08.bilivideo.com","cn-gdgz-fx-01-10.bilivideo.com","cn-gdgz-gd-01-01.bilivideo.com","cn-gdst-cm-01-01.bilivideo.com","cn-gdst-cm-01-02.bilivideo.com","cn-gdst-cm-01-03.bilivideo.com","cn-gdst-cm-01-04.bilivideo.com","cn-gdst-cm-01-05.bilivideo.com","cn-gdst-cm-01-06.bilivideo.com","cn-gdst-cm-01-07.bilivideo.com","cn-gdst-cm-01-10.bilivideo.com","cn-gdst-cm-01-12.bilivideo.com","cn-gdst-cm-01-15.bilivideo.com","cn-gdst-cm-01-17.bilivideo.com","upos-sz-302kodo.bilivideo.com","upos-sz-dynqn.bilivideo.com","upos-sz-estgcos.bilivideo.com","upos-sz-estghw.bilivideo.com","upos-sz-mirroralibstar1.bilivideo.com","upos-sz-mirrorbd.bilivideo.com","upos-sz-mirrorcf1ov.bilivideo.com","upos-sz-mirrorcosbstar.bilivideo.com","upos-sz-mirrorcosdisp.bilivideo.com","upos-sz-mirrorctos.bilivideo.com","upos-sz-mirrorhwdisp.bilivideo.com","cn-fjfz-fx-01-01.bilivideo.com","cn-fjfz-fx-01-02.bilivideo.com","cn-fjfz-fx-01-03.bilivideo.com","cn-fjfz-fx-01-04.bilivideo.com","cn-fjfz-fx-01-05.bilivideo.com","cn-fjfz-fx-01-06.bilivideo.com","cn-fjqz-cm-01-01.bilivideo.com","cn-fjqz-cm-01-02.bilivideo.com","cn-fjqz-cm-01-03.bilivideo.com","cn-fjqz-cm-01-04.bilivideo.com","cn-fjqz-cm-01-05.bilivideo.com","cn-fjqz-cm-01-06.bilivideo.com","cn-fjqz-cm-01-07.bilivideo.com","cn-fjqz-cm-01-08.bilivideo.com","cn-hblf-ct-01-06.bilivideo.com","cn-hbsjz-cm-02-02.bilivideo.com","cn-hbsjz-cm-02-03.bilivideo.com","cn-hbsjz-cm-02-04.bilivideo.com","cn-hbsjz-cm-02-05.bilivideo.com","cn-hbsjz-cm-02-07.bilivideo.com","cn-hbsjz-cm-02-08.bilivideo.com","cn-hbsjz-cm-02-10.bilivideo.com","cn-hbsjz-cm-02-11.bilivideo.com","cn-hbsjz-cm-02-12.bilivideo.com","cn-hbsjz-cm-02-13.bilivideo.com","cn-hbsjz-cm-02-14.bilivideo.com","cn-hljheb-cm-01-01.bilivideo.com","cn-hljheb-cm-01-03.bilivideo.com","cn-hljheb-ct-01-02.bilivideo.com","cn-hljheb-ct-01-03.bilivideo.com","cn-hljheb-ct-01-04.bilivideo.com","cn-hljheb-ct-01-07.bilivideo.com","cn-hnzz-cm-01-01.bilivideo.com","cn-hnzz-cm-01-02.bilivideo.com","cn-hnzz-cm-01-03.bilivideo.com","cn-hnzz-cm-01-04.bilivideo.com","cn-hnzz-cm-01-05.bilivideo.com","cn-hnzz-cm-01-06.bilivideo.com","cn-hnzz-cm-01-09.bilivideo.com","cn-hnzz-cm-01-11.bilivideo.com","cn-hnzz-fx-01-01.bilivideo.com","cn-hnzz-fx-01-08.bilivideo.com","cn-hbwh-cm-01-01.bilivideo.com","cn-hbwh-cm-01-02.bilivideo.com","cn-hbwh-cm-01-04.bilivideo.com","cn-hbwh-cm-01-05.bilivideo.com","cn-hbwh-cm-01-06.bilivideo.com","cn-hbwh-cm-01-08.bilivideo.com","cn-hbwh-cm-01-09.bilivideo.com","cn-hbwh-cm-01-10.bilivideo.com","cn-hbwh-cm-01-12.bilivideo.com","cn-hbwh-cm-01-13.bilivideo.com","cn-hbwh-cm-01-17.bilivideo.com","cn-hbwh-cm-01-19.bilivideo.com","cn-hbwh-fx-01-01.bilivideo.com","cn-hbwh-fx-01-02.bilivideo.com","cn-hbwh-fx-01-12.bilivideo.com","cn-hbwh-fx-01-13.bilivideo.com","cn-hbyc-ct-02-02.bilivideo.com","cn-hbyc-ct-02-04.bilivideo.com","cn-hbyc-ct-02-06.bilivideo.com","cn-hbyc-ct-02-10.bilivideo.com","cn-hbyc-ct-02-11.bilivideo.com","cn-hbyc-ct-02-12.bilivideo.com","cn-hbyc-ct-02-19.bilivideo.com","cn-hbyc-ct-02-23.bilivideo.com","cn-hncs-cm-03-04.bilivideo.com","cn-hncs-cm-03-09.bilivideo.com","cn-hncs-cm-03-11.bilivideo.com","cn-hncs-cm-03-12.bilivideo.com","cn-hncs-cu-01-01.bilivideo.com","cn-hncs-cu-01-02.bilivideo.com","cn-hncs-cu-01-03.bilivideo.com","cn-hncs-cu-01-06.bilivideo.com","cn-hncs-cu-v-01.bilivideo.com","cn-hncs-cu-v-03.bilivideo.com","cn-hncs-fx-01-01.bilivideo.com","cn-jsnj-fx-02-05.bilivideo.com","cn-jsnj-fx-02-07.bilivideo.com","cn-jsnj-fx-02-10.bilivideo.com","cn-jsnj-gd-01-02.bilivideo.com","cn-jssz-cm-02-07.bilivideo.com","cn-jssz-cm-02-08.bilivideo.com","cn-jssz-cm-02-18.bilivideo.com","cn-jssz-cm-02-20.bilivideo.com","cn-jssz-cm-02-25.bilivideo.com","cn-jssz-cm-02-31.bilivideo.com","cn-jssz-cm-02-34.bilivideo.com","cn-jssz-cm-02-35.bilivideo.com","cn-jssz-cm-02-40.bilivideo.com","cn-jssz-cm-02-42.bilivideo.com","cn-jxjj-ct-01-01.bilivideo.com","cn-jxjj-ct-01-02.bilivideo.com","cn-jxjj-ct-01-05.bilivideo.com","cn-jxjj-ct-01-14.bilivideo.com","cn-jxnc-cm-01-04.bilivideo.com","cn-jxnc-cm-01-09.bilivideo.com","cn-jxnc-cm-01-12.bilivideo.com","cn-jxnc-cm-01-19.bilivideo.com","cn-jxnc-cm-01-42.bilivideo.com","cn-lndl-ct-01-01.bilivideo.com","cn-lndl-ct-01-04.bilivideo.com","cn-lnsy-cm-01-01.bilivideo.com","cn-lnsy-cm-01-03.bilivideo.com","cn-lnsy-cm-01-04.bilivideo.com","cn-lnsy-cm-01-05.bilivideo.com","cn-lnsy-cm-01-06.bilivideo.com","cn-lnsy-cu-01-03.bilivideo.com","cn-lnsy-cu-01-06.bilivideo.com","cn-nmghhht-cm-01-11.bilivideo.com","cn-nmghhht-cu-01-01.bilivideo.com","cn-nmghhht-cu-01-08.bilivideo.com","cn-nmghhht-cu-01-09.bilivideo.com","cn-nmghhht-cu-01-10.bilivideo.com","cn-nmghhht-cu-01-12.bilivideo.com","cn-nmghhht-cu-01-15.bilivideo.com","cn-sdjn-cm-02-01.bilivideo.com","cn-sdjn-cm-02-02.bilivideo.com","cn-sdjn-cm-02-03.bilivideo.com","cn-sdjn-cm-02-04.bilivideo.com","cn-sdjn-cm-02-06.bilivideo.com","cn-sdjn-cm-02-10.bilivideo.com","cn-sdjn-fx-01-01.bilivideo.com","cn-sdjn-fx-01-02.bilivideo.com","cn-sdqd-ccc-01-01.bilivideo.com","cn-sdqd-cu-01-01.bilivideo.com","cn-sdqd-cu-01-08.bilivideo.com","cn-sdqd-cu-01-09.bilivideo.com","cn-sdqd-cu-01-11.bilivideo.com","cn-sdqd-cu-01-16.bilivideo.com","cn-sdqd-cu-01-17.bilivideo.com","cn-sdqd-cu-01-21.bilivideo.com","cn-sdqd-cu-01-22.bilivideo.com","cn-sdqd-cu-01-23.bilivideo.com","cn-sdqd-cu-01-24.bilivideo.com","cn-sdqd-cu-01-25.bilivideo.com","cn-sxty-cm-02-04.bilivideo.com","cn-sxty-cm-02-09.bilivideo.com","cn-sxty-cm-02-10.bilivideo.com","cn-sxty-cu-03-01.bilivideo.com","cn-sxty-cu-03-02.bilivideo.com","cn-sxty-cu-03-03.bilivideo.com","cn-sxty-cu-03-04.bilivideo.com","cn-sxty-cu-03-05.bilivideo.com","cn-sxty-cu-03-06.bilivideo.com","cn-sxty-cu-03-08.bilivideo.com","cn-sxxa-cm-01-01.bilivideo.com","cn-sxxa-cm-01-02.bilivideo.com","cn-sxxa-cm-01-04.bilivideo.com","cn-sxxa-cm-01-09.bilivideo.com","cn-sxxa-cm-01-12.bilivideo.com","cn-sxxa-ct-03-02.bilivideo.com","cn-sxxa-ct-03-03.bilivideo.com","cn-sxxa-ct-03-04.bilivideo.com","cn-sxxa-cu-02-01.bilivideo.com","cn-sxxa-cu-02-02.bilivideo.com","cn-sccd-cm-03-02.bilivideo.com","cn-sccd-cm-03-05.bilivideo.com","cn-sccd-ct-01-02.bilivideo.com","cn-sccd-ct-01-08.bilivideo.com","cn-sccd-ct-01-10.bilivideo.com","cn-sccd-ct-01-17.bilivideo.com","cn-sccd-ct-01-18.bilivideo.com","cn-sccd-ct-01-19.bilivideo.com","cn-sccd-ct-01-20.bilivideo.com","cn-sccd-ct-01-21.bilivideo.com","cn-sccd-ct-01-22.bilivideo.com","cn-sccd-ct-01-23.bilivideo.com","cn-sccd-ct-01-24.bilivideo.com","cn-sccd-ct-01-25.bilivideo.com","cn-sccd-ct-01-26.bilivideo.com","cn-sccd-ct-01-27.bilivideo.com","cn-sccd-ct-01-29.bilivideo.com","cn-sccd-cu-01-02.bilivideo.com","cn-sccd-cu-01-03.bilivideo.com","cn-sccd-cu-01-04.bilivideo.com","cn-sccd-cu-01-05.bilivideo.com","cn-sccd-cu-01-06.bilivideo.com","cn-sccd-cu-01-07.bilivideo.com","cn-sccd-cu-01-09.bilivideo.com","cn-sccd-fx-01-01.bilivideo.com","cn-sccd-fx-01-06.bilivideo.com","cn-scdy-ct-01-05.bilivideo.com","cn-cq-cm-01-01.bilivideo.com","cn-cq-cm-01-02.bilivideo.com","cn-cq-cm-01-04.bilivideo.com","cn-cq-ct-01-05.bilivideo.com","cn-cq-ct-01-16.bilivideo.com","cn-cq-ct-01-20.bilivideo.com","cn-cq-ct-01-24.bilivideo.com","cn-tj-cm-02-01.bilivideo.com","cn-tj-cm-02-02.bilivideo.com","cn-tj-cm-02-04.bilivideo.com","cn-tj-cm-02-05.bilivideo.com","cn-tj-cm-02-06.bilivideo.com","cn-tj-cm-02-07.bilivideo.com","cn-tj-cu-01-02.bilivideo.com","cn-tj-cu-01-03.bilivideo.com","cn-tj-cu-01-04.bilivideo.com","cn-tj-cu-01-05.bilivideo.com","cn-tj-cu-01-06.bilivideo.com","cn-tj-cu-01-07.bilivideo.com","cn-tj-cu-01-09.bilivideo.com","cn-tj-cu-01-10.bilivideo.com","cn-tj-cu-01-11.bilivideo.com","cn-tj-cu-01-12.bilivideo.com","cn-tj-cu-01-13.bilivideo.com","cn-xj-cm-02-01.bilivideo.com","cn-xj-cm-02-03.bilivideo.com","cn-xj-cm-02-04.bilivideo.com","cn-xj-cm-02-06.bilivideo.com","cn-xj-ct-01-01.bilivideo.com","cn-xj-ct-01-02.bilivideo.com","cn-xj-ct-01-03.bilivideo.com","cn-xj-ct-01-04.bilivideo.com","cn-xj-ct-01-05.bilivideo.com","cn-xj-ct-02-02.bilivideo.com","cn-zjhz-cm-01-01.bilivideo.com","cn-zjhz-cm-01-04.bilivideo.com","cn-zjhz-cm-01-07.bilivideo.com","cn-zjhz-cm-01-12.bilivideo.com","cn-zjhz-cm-01-17.bilivideo.com","cn-zjhz-cu-01-01.bilivideo.com","cn-zjhz-cu-01-02.bilivideo.com","cn-zjhz-cu-01-05.bilivideo.com","cn-zjhz-cu-v-02.bilivideo.com","cn-zjhz3-wasu-bcache-05.bilivideo.com","cn-zjhz3-wasu-bcache-11.bilivideo.com","cn-zjhz3-wasu-bcache-15.bilivideo.com","cn-zjhz3-wasu-bcache-20.bilivideo.com","cn-zjjh-ct-04-03.bilivideo.com","cn-zjjh-ct-04-06.bilivideo.com","cn-zjjh-ct-04-12.bilivideo.com","cn-zjjh-ct-04-13.bilivideo.com","cn-zjjh-ct-04-14.bilivideo.com","cn-zjjh-ct-04-15.bilivideo.com","cn-zjjh-ct-04-16.bilivideo.com","cn-zjjh-ct-04-24.bilivideo.com","cn-zjjh-ct-04-26.bilivideo.com","cn-zjjh-ct-04-27.bilivideo.com","cn-zjjh-ct-04-28.bilivideo.com","cn-zjjh-ct-04-29.bilivideo.com","cn-zjjh-ct-04-30.bilivideo.com","cn-zjjh-ct-04-33.bilivideo.com","cn-zjjh-ct-04-34.bilivideo.com","c0--cn-gotcha01.bilivideo.com","d0--cn-gotcha09.bilivideo.com","d1--cn-gotcha04b.bilivideo.com","d1--cn-gotcha07b.bilivideo.com","d1--cn-gotcha101.bilivideo.com","d1--cn-gotcha102.bilivideo.com","d1--cn-gotcha204-1.bilivideo.com","d1--cn-gotcha204-3.bilivideo.com","d1--cn-gotcha204-4.bilivideo.com","d1--cn-gotcha207.bilivideo.com","d1--cn-gotcha208b.bilivideo.com","d1--cn-gotcha211.bilivideo.com","d1--cn-gotcha308.bilivideo.com","d1--ov-gotcha01.bilivideo.com","d1--ov-gotcha03.bilivideo.com","d1--ov-gotcha207.bilivideo.com","d1--ov-gotcha207b.bilivideo.com","d1--ov-gotcha208.bilivideo.com","d1--ov-gotcha209.bilivideo.com","d1--ov-gotcha210.bilivideo.com","d1--p1--cn-gotcha04.bilivideo.com","d1--tf-gotcha04.bilivideo.com","cn-hk-eq-01-01.bilivideo.com","cn-hk-eq-01-03.bilivideo.com","cn-hk-eq-01-09.bilivideo.com","cn-hk-eq-01-10.bilivideo.com","cn-hk-eq-01-12.bilivideo.com","cn-hk-eq-01-13.bilivideo.com","cn-hk-eq-01-14.bilivideo.com","cn-hk-eq-bcache-13.bilivideo.com","upos-hz-mirrorakam.akamaized.net","upos-sz-mirror08h.bilivideo.com","upos-sz-mirroraliov.bilivideo.com","upos-sz-mirrorcosov.bilivideo.com",tag=港澳台 · OverseaVideo,desc=港澳台与海外视频源。优先尝试本地同运营商节点。
+Host.BStar = select,"upos-sz-mirror08c.bilivideo.com","cn-bj-cc-03-14.bilivideo.com","cn-bj-cc-03-17.bilivideo.com","cn-bj-fx-01-04.bilivideo.com","cn-bj-fx-01-05.bilivideo.com","cn-bj-se-01-05.bilivideo.com","cn-sh-ct-01-01.bilivideo.com","cn-sh-ct-01-06.bilivideo.com","cn-sh-ct-01-13.bilivideo.com","cn-sh-ct-01-15.bilivideo.com","cn-sh-ct-01-23.bilivideo.com","cn-sh-ct-01-24.bilivideo.com","cn-sh-ct-01-35.bilivideo.com","cn-sh-ct-01-36.bilivideo.com","cn-sh-office-bcache-01.bilivideo.com","cn-gddg-ccc-01-01.bilivideo.com","cn-gddg-cm-01-06.bilivideo.com","cn-gddg-ct-01-10.bilivideo.com","cn-gddg-ct-01-11.bilivideo.com","cn-gddg-ct-01-12.bilivideo.com","cn-gddg-ct-01-13.bilivideo.com","cn-gddg-ct-01-15.bilivideo.com","cn-gddg-ct-01-17.bilivideo.com","cn-gddg-ct-01-18.bilivideo.com","cn-gddg-ct-01-21.bilivideo.com","cn-gddg-ct-01-24.bilivideo.com","cn-gddg-cu-01-04.bilivideo.com","cn-gddg-cu-01-06.bilivideo.com","cn-gddg-cu-01-07.bilivideo.com","cn-gdfs-cc-02-02.bilivideo.com","cn-gdfs-cc-02-06.bilivideo.com","cn-gdfs-cc-02-07.bilivideo.com","cn-gdfs-cc-02-18.bilivideo.com","cn-gdfs-ct-01-01.bilivideo.com","cn-gdfs-ct-01-04.bilivideo.com","cn-gdfs-ct-01-05.bilivideo.com","cn-gdfs-ct-01-06.bilivideo.com","cn-gdfs-ct-01-07.bilivideo.com","cn-gdfs-ct-01-08.bilivideo.com","cn-gdfs-ct-01-09.bilivideo.com","cn-gdfs-ct-01-10.bilivideo.com","cn-gdfs-ct-01-12.bilivideo.com","cn-gdfs-ct-01-13.bilivideo.com","cn-gdfs-ct-01-14.bilivideo.com","cn-gdfs-ct-01-16.bilivideo.com","cn-gdfs-ct-01-17.bilivideo.com","cn-gdfs-ct-01-18.bilivideo.com","cn-gdfs-ct-01-19.bilivideo.com","cn-gdfs-ct-01-21.bilivideo.com","cn-gdfs-ct-01-22.bilivideo.com","cn-gdgz-cm-01-02.bilivideo.com","cn-gdgz-cm-01-10.bilivideo.com","cn-gdgz-fx-01-01.bilivideo.com","cn-gdgz-fx-01-02.bilivideo.com","cn-gdgz-fx-01-03.bilivideo.com","cn-gdgz-fx-01-04.bilivideo.com","cn-gdgz-fx-01-08.bilivideo.com","cn-gdgz-fx-01-10.bilivideo.com","cn-gdgz-gd-01-01.bilivideo.com","cn-gdst-cm-01-01.bilivideo.com","cn-gdst-cm-01-02.bilivideo.com","cn-gdst-cm-01-03.bilivideo.com","cn-gdst-cm-01-04.bilivideo.com","cn-gdst-cm-01-05.bilivideo.com","cn-gdst-cm-01-06.bilivideo.com","cn-gdst-cm-01-07.bilivideo.com","cn-gdst-cm-01-10.bilivideo.com","cn-gdst-cm-01-12.bilivideo.com","cn-gdst-cm-01-15.bilivideo.com","cn-gdst-cm-01-17.bilivideo.com","upos-sz-302kodo.bilivideo.com","upos-sz-dynqn.bilivideo.com","upos-sz-estgcos.bilivideo.com","upos-sz-estghw.bilivideo.com","upos-sz-mirroralibstar1.bilivideo.com","upos-sz-mirrorbd.bilivideo.com","upos-sz-mirrorcf1ov.bilivideo.com","upos-sz-mirrorcosbstar.bilivideo.com","upos-sz-mirrorcosdisp.bilivideo.com","upos-sz-mirrorctos.bilivideo.com","upos-sz-mirrorhwdisp.bilivideo.com","cn-fjfz-fx-01-01.bilivideo.com","cn-fjfz-fx-01-02.bilivideo.com","cn-fjfz-fx-01-03.bilivideo.com","cn-fjfz-fx-01-04.bilivideo.com","cn-fjfz-fx-01-05.bilivideo.com","cn-fjfz-fx-01-06.bilivideo.com","cn-fjqz-cm-01-01.bilivideo.com","cn-fjqz-cm-01-02.bilivideo.com","cn-fjqz-cm-01-03.bilivideo.com","cn-fjqz-cm-01-04.bilivideo.com","cn-fjqz-cm-01-05.bilivideo.com","cn-fjqz-cm-01-06.bilivideo.com","cn-fjqz-cm-01-07.bilivideo.com","cn-fjqz-cm-01-08.bilivideo.com","cn-hblf-ct-01-06.bilivideo.com","cn-hbsjz-cm-02-02.bilivideo.com","cn-hbsjz-cm-02-03.bilivideo.com","cn-hbsjz-cm-02-04.bilivideo.com","cn-hbsjz-cm-02-05.bilivideo.com","cn-hbsjz-cm-02-07.bilivideo.com","cn-hbsjz-cm-02-08.bilivideo.com","cn-hbsjz-cm-02-10.bilivideo.com","cn-hbsjz-cm-02-11.bilivideo.com","cn-hbsjz-cm-02-12.bilivideo.com","cn-hbsjz-cm-02-13.bilivideo.com","cn-hbsjz-cm-02-14.bilivideo.com","cn-hljheb-cm-01-01.bilivideo.com","cn-hljheb-cm-01-03.bilivideo.com","cn-hljheb-ct-01-02.bilivideo.com","cn-hljheb-ct-01-03.bilivideo.com","cn-hljheb-ct-01-04.bilivideo.com","cn-hljheb-ct-01-07.bilivideo.com","cn-hnzz-cm-01-01.bilivideo.com","cn-hnzz-cm-01-02.bilivideo.com","cn-hnzz-cm-01-03.bilivideo.com","cn-hnzz-cm-01-04.bilivideo.com","cn-hnzz-cm-01-05.bilivideo.com","cn-hnzz-cm-01-06.bilivideo.com","cn-hnzz-cm-01-09.bilivideo.com","cn-hnzz-cm-01-11.bilivideo.com","cn-hnzz-fx-01-01.bilivideo.com","cn-hnzz-fx-01-08.bilivideo.com","cn-hbwh-cm-01-01.bilivideo.com","cn-hbwh-cm-01-02.bilivideo.com","cn-hbwh-cm-01-04.bilivideo.com","cn-hbwh-cm-01-05.bilivideo.com","cn-hbwh-cm-01-06.bilivideo.com","cn-hbwh-cm-01-08.bilivideo.com","cn-hbwh-cm-01-09.bilivideo.com","cn-hbwh-cm-01-10.bilivideo.com","cn-hbwh-cm-01-12.bilivideo.com","cn-hbwh-cm-01-13.bilivideo.com","cn-hbwh-cm-01-17.bilivideo.com","cn-hbwh-cm-01-19.bilivideo.com","cn-hbwh-fx-01-01.bilivideo.com","cn-hbwh-fx-01-02.bilivideo.com","cn-hbwh-fx-01-12.bilivideo.com","cn-hbwh-fx-01-13.bilivideo.com","cn-hbyc-ct-02-02.bilivideo.com","cn-hbyc-ct-02-04.bilivideo.com","cn-hbyc-ct-02-06.bilivideo.com","cn-hbyc-ct-02-10.bilivideo.com","cn-hbyc-ct-02-11.bilivideo.com","cn-hbyc-ct-02-12.bilivideo.com","cn-hbyc-ct-02-19.bilivideo.com","cn-hbyc-ct-02-23.bilivideo.com","cn-hncs-cm-03-04.bilivideo.com","cn-hncs-cm-03-09.bilivideo.com","cn-hncs-cm-03-11.bilivideo.com","cn-hncs-cm-03-12.bilivideo.com","cn-hncs-cu-01-01.bilivideo.com","cn-hncs-cu-01-02.bilivideo.com","cn-hncs-cu-01-03.bilivideo.com","cn-hncs-cu-01-06.bilivideo.com","cn-hncs-cu-v-01.bilivideo.com","cn-hncs-cu-v-03.bilivideo.com","cn-hncs-fx-01-01.bilivideo.com","cn-jsnj-fx-02-05.bilivideo.com","cn-jsnj-fx-02-07.bilivideo.com","cn-jsnj-fx-02-10.bilivideo.com","cn-jsnj-gd-01-02.bilivideo.com","cn-jssz-cm-02-07.bilivideo.com","cn-jssz-cm-02-08.bilivideo.com","cn-jssz-cm-02-18.bilivideo.com","cn-jssz-cm-02-20.bilivideo.com","cn-jssz-cm-02-25.bilivideo.com","cn-jssz-cm-02-31.bilivideo.com","cn-jssz-cm-02-34.bilivideo.com","cn-jssz-cm-02-35.bilivideo.com","cn-jssz-cm-02-40.bilivideo.com","cn-jssz-cm-02-42.bilivideo.com","cn-jxjj-ct-01-01.bilivideo.com","cn-jxjj-ct-01-02.bilivideo.com","cn-jxjj-ct-01-05.bilivideo.com","cn-jxjj-ct-01-14.bilivideo.com","cn-jxnc-cm-01-04.bilivideo.com","cn-jxnc-cm-01-09.bilivideo.com","cn-jxnc-cm-01-12.bilivideo.com","cn-jxnc-cm-01-19.bilivideo.com","cn-jxnc-cm-01-42.bilivideo.com","cn-lndl-ct-01-01.bilivideo.com","cn-lndl-ct-01-04.bilivideo.com","cn-lnsy-cm-01-01.bilivideo.com","cn-lnsy-cm-01-03.bilivideo.com","cn-lnsy-cm-01-04.bilivideo.com","cn-lnsy-cm-01-05.bilivideo.com","cn-lnsy-cm-01-06.bilivideo.com","cn-lnsy-cu-01-03.bilivideo.com","cn-lnsy-cu-01-06.bilivideo.com","cn-nmghhht-cm-01-11.bilivideo.com","cn-nmghhht-cu-01-01.bilivideo.com","cn-nmghhht-cu-01-08.bilivideo.com","cn-nmghhht-cu-01-09.bilivideo.com","cn-nmghhht-cu-01-10.bilivideo.com","cn-nmghhht-cu-01-12.bilivideo.com","cn-nmghhht-cu-01-15.bilivideo.com","cn-sdjn-cm-02-01.bilivideo.com","cn-sdjn-cm-02-02.bilivideo.com","cn-sdjn-cm-02-03.bilivideo.com","cn-sdjn-cm-02-04.bilivideo.com","cn-sdjn-cm-02-06.bilivideo.com","cn-sdjn-cm-02-10.bilivideo.com","cn-sdjn-fx-01-01.bilivideo.com","cn-sdjn-fx-01-02.bilivideo.com","cn-sdqd-ccc-01-01.bilivideo.com","cn-sdqd-cu-01-01.bilivideo.com","cn-sdqd-cu-01-08.bilivideo.com","cn-sdqd-cu-01-09.bilivideo.com","cn-sdqd-cu-01-11.bilivideo.com","cn-sdqd-cu-01-16.bilivideo.com","cn-sdqd-cu-01-17.bilivideo.com","cn-sdqd-cu-01-21.bilivideo.com","cn-sdqd-cu-01-22.bilivideo.com","cn-sdqd-cu-01-23.bilivideo.com","cn-sdqd-cu-01-24.bilivideo.com","cn-sdqd-cu-01-25.bilivideo.com","cn-sxty-cm-02-04.bilivideo.com","cn-sxty-cm-02-09.bilivideo.com","cn-sxty-cm-02-10.bilivideo.com","cn-sxty-cu-03-01.bilivideo.com","cn-sxty-cu-03-02.bilivideo.com","cn-sxty-cu-03-03.bilivideo.com","cn-sxty-cu-03-04.bilivideo.com","cn-sxty-cu-03-05.bilivideo.com","cn-sxty-cu-03-06.bilivideo.com","cn-sxty-cu-03-08.bilivideo.com","cn-sxxa-cm-01-01.bilivideo.com","cn-sxxa-cm-01-02.bilivideo.com","cn-sxxa-cm-01-04.bilivideo.com","cn-sxxa-cm-01-09.bilivideo.com","cn-sxxa-cm-01-12.bilivideo.com","cn-sxxa-ct-03-02.bilivideo.com","cn-sxxa-ct-03-03.bilivideo.com","cn-sxxa-ct-03-04.bilivideo.com","cn-sxxa-cu-02-01.bilivideo.com","cn-sxxa-cu-02-02.bilivideo.com","cn-sccd-cm-03-02.bilivideo.com","cn-sccd-cm-03-05.bilivideo.com","cn-sccd-ct-01-02.bilivideo.com","cn-sccd-ct-01-08.bilivideo.com","cn-sccd-ct-01-10.bilivideo.com","cn-sccd-ct-01-17.bilivideo.com","cn-sccd-ct-01-18.bilivideo.com","cn-sccd-ct-01-19.bilivideo.com","cn-sccd-ct-01-20.bilivideo.com","cn-sccd-ct-01-21.bilivideo.com","cn-sccd-ct-01-22.bilivideo.com","cn-sccd-ct-01-23.bilivideo.com","cn-sccd-ct-01-24.bilivideo.com","cn-sccd-ct-01-25.bilivideo.com","cn-sccd-ct-01-26.bilivideo.com","cn-sccd-ct-01-27.bilivideo.com","cn-sccd-ct-01-29.bilivideo.com","cn-sccd-cu-01-02.bilivideo.com","cn-sccd-cu-01-03.bilivideo.com","cn-sccd-cu-01-04.bilivideo.com","cn-sccd-cu-01-05.bilivideo.com","cn-sccd-cu-01-06.bilivideo.com","cn-sccd-cu-01-07.bilivideo.com","cn-sccd-cu-01-09.bilivideo.com","cn-sccd-fx-01-01.bilivideo.com","cn-sccd-fx-01-06.bilivideo.com","cn-scdy-ct-01-05.bilivideo.com","cn-cq-cm-01-01.bilivideo.com","cn-cq-cm-01-02.bilivideo.com","cn-cq-cm-01-04.bilivideo.com","cn-cq-ct-01-05.bilivideo.com","cn-cq-ct-01-16.bilivideo.com","cn-cq-ct-01-20.bilivideo.com","cn-cq-ct-01-24.bilivideo.com","cn-tj-cm-02-01.bilivideo.com","cn-tj-cm-02-02.bilivideo.com","cn-tj-cm-02-04.bilivideo.com","cn-tj-cm-02-05.bilivideo.com","cn-tj-cm-02-06.bilivideo.com","cn-tj-cm-02-07.bilivideo.com","cn-tj-cu-01-02.bilivideo.com","cn-tj-cu-01-03.bilivideo.com","cn-tj-cu-01-04.bilivideo.com","cn-tj-cu-01-05.bilivideo.com","cn-tj-cu-01-06.bilivideo.com","cn-tj-cu-01-07.bilivideo.com","cn-tj-cu-01-09.bilivideo.com","cn-tj-cu-01-10.bilivideo.com","cn-tj-cu-01-11.bilivideo.com","cn-tj-cu-01-12.bilivideo.com","cn-tj-cu-01-13.bilivideo.com","cn-xj-cm-02-01.bilivideo.com","cn-xj-cm-02-03.bilivideo.com","cn-xj-cm-02-04.bilivideo.com","cn-xj-cm-02-06.bilivideo.com","cn-xj-ct-01-01.bilivideo.com","cn-xj-ct-01-02.bilivideo.com","cn-xj-ct-01-03.bilivideo.com","cn-xj-ct-01-04.bilivideo.com","cn-xj-ct-01-05.bilivideo.com","cn-xj-ct-02-02.bilivideo.com","cn-zjhz-cm-01-01.bilivideo.com","cn-zjhz-cm-01-04.bilivideo.com","cn-zjhz-cm-01-07.bilivideo.com","cn-zjhz-cm-01-12.bilivideo.com","cn-zjhz-cm-01-17.bilivideo.com","cn-zjhz-cu-01-01.bilivideo.com","cn-zjhz-cu-01-02.bilivideo.com","cn-zjhz-cu-01-05.bilivideo.com","cn-zjhz-cu-v-02.bilivideo.com","cn-zjhz3-wasu-bcache-05.bilivideo.com","cn-zjhz3-wasu-bcache-11.bilivideo.com","cn-zjhz3-wasu-bcache-15.bilivideo.com","cn-zjhz3-wasu-bcache-20.bilivideo.com","cn-zjjh-ct-04-03.bilivideo.com","cn-zjjh-ct-04-06.bilivideo.com","cn-zjjh-ct-04-12.bilivideo.com","cn-zjjh-ct-04-13.bilivideo.com","cn-zjjh-ct-04-14.bilivideo.com","cn-zjjh-ct-04-15.bilivideo.com","cn-zjjh-ct-04-16.bilivideo.com","cn-zjjh-ct-04-24.bilivideo.com","cn-zjjh-ct-04-26.bilivideo.com","cn-zjjh-ct-04-27.bilivideo.com","cn-zjjh-ct-04-28.bilivideo.com","cn-zjjh-ct-04-29.bilivideo.com","cn-zjjh-ct-04-30.bilivideo.com","cn-zjjh-ct-04-33.bilivideo.com","cn-zjjh-ct-04-34.bilivideo.com","c0--cn-gotcha01.bilivideo.com","d0--cn-gotcha09.bilivideo.com","d1--cn-gotcha04b.bilivideo.com","d1--cn-gotcha07b.bilivideo.com","d1--cn-gotcha101.bilivideo.com","d1--cn-gotcha102.bilivideo.com","d1--cn-gotcha204-1.bilivideo.com","d1--cn-gotcha204-3.bilivideo.com","d1--cn-gotcha204-4.bilivideo.com","d1--cn-gotcha207.bilivideo.com","d1--cn-gotcha208b.bilivideo.com","d1--cn-gotcha211.bilivideo.com","d1--cn-gotcha308.bilivideo.com","d1--ov-gotcha01.bilivideo.com","d1--ov-gotcha03.bilivideo.com","d1--ov-gotcha207.bilivideo.com","d1--ov-gotcha207b.bilivideo.com","d1--ov-gotcha208.bilivideo.com","d1--ov-gotcha209.bilivideo.com","d1--ov-gotcha210.bilivideo.com","d1--p1--cn-gotcha04.bilivideo.com","d1--tf-gotcha04.bilivideo.com","cn-hk-eq-01-01.bilivideo.com","cn-hk-eq-01-03.bilivideo.com","cn-hk-eq-01-09.bilivideo.com","cn-hk-eq-01-10.bilivideo.com","cn-hk-eq-01-12.bilivideo.com","cn-hk-eq-01-13.bilivideo.com","cn-hk-eq-01-14.bilivideo.com","cn-hk-eq-bcache-13.bilivideo.com","upos-hz-mirrorakam.akamaized.net","upos-sz-mirror08h.bilivideo.com","upos-sz-mirroraliov.bilivideo.com","upos-sz-mirrorcosov.bilivideo.com",tag=国际版 · BStar,desc=仅用于国际版视频。节点是否支持该资源取决于源站。
+Host.PCDN = select,"upos-sz-mirror08c.bilivideo.com","cn-bj-cc-03-14.bilivideo.com","cn-bj-cc-03-17.bilivideo.com","cn-bj-fx-01-04.bilivideo.com","cn-bj-fx-01-05.bilivideo.com","cn-bj-se-01-05.bilivideo.com","cn-sh-ct-01-01.bilivideo.com","cn-sh-ct-01-06.bilivideo.com","cn-sh-ct-01-13.bilivideo.com","cn-sh-ct-01-15.bilivideo.com","cn-sh-ct-01-23.bilivideo.com","cn-sh-ct-01-24.bilivideo.com","cn-sh-ct-01-35.bilivideo.com","cn-sh-ct-01-36.bilivideo.com","cn-sh-office-bcache-01.bilivideo.com","cn-gddg-ccc-01-01.bilivideo.com","cn-gddg-cm-01-06.bilivideo.com","cn-gddg-ct-01-10.bilivideo.com","cn-gddg-ct-01-11.bilivideo.com","cn-gddg-ct-01-12.bilivideo.com","cn-gddg-ct-01-13.bilivideo.com","cn-gddg-ct-01-15.bilivideo.com","cn-gddg-ct-01-17.bilivideo.com","cn-gddg-ct-01-18.bilivideo.com","cn-gddg-ct-01-21.bilivideo.com","cn-gddg-ct-01-24.bilivideo.com","cn-gddg-cu-01-04.bilivideo.com","cn-gddg-cu-01-06.bilivideo.com","cn-gddg-cu-01-07.bilivideo.com","cn-gdfs-cc-02-02.bilivideo.com","cn-gdfs-cc-02-06.bilivideo.com","cn-gdfs-cc-02-07.bilivideo.com","cn-gdfs-cc-02-18.bilivideo.com","cn-gdfs-ct-01-01.bilivideo.com","cn-gdfs-ct-01-04.bilivideo.com","cn-gdfs-ct-01-05.bilivideo.com","cn-gdfs-ct-01-06.bilivideo.com","cn-gdfs-ct-01-07.bilivideo.com","cn-gdfs-ct-01-08.bilivideo.com","cn-gdfs-ct-01-09.bilivideo.com","cn-gdfs-ct-01-10.bilivideo.com","cn-gdfs-ct-01-12.bilivideo.com","cn-gdfs-ct-01-13.bilivideo.com","cn-gdfs-ct-01-14.bilivideo.com","cn-gdfs-ct-01-16.bilivideo.com","cn-gdfs-ct-01-17.bilivideo.com","cn-gdfs-ct-01-18.bilivideo.com","cn-gdfs-ct-01-19.bilivideo.com","cn-gdfs-ct-01-21.bilivideo.com","cn-gdfs-ct-01-22.bilivideo.com","cn-gdgz-cm-01-02.bilivideo.com","cn-gdgz-cm-01-10.bilivideo.com","cn-gdgz-fx-01-01.bilivideo.com","cn-gdgz-fx-01-02.bilivideo.com","cn-gdgz-fx-01-03.bilivideo.com","cn-gdgz-fx-01-04.bilivideo.com","cn-gdgz-fx-01-08.bilivideo.com","cn-gdgz-fx-01-10.bilivideo.com","cn-gdgz-gd-01-01.bilivideo.com","cn-gdst-cm-01-01.bilivideo.com","cn-gdst-cm-01-02.bilivideo.com","cn-gdst-cm-01-03.bilivideo.com","cn-gdst-cm-01-04.bilivideo.com","cn-gdst-cm-01-05.bilivideo.com","cn-gdst-cm-01-06.bilivideo.com","cn-gdst-cm-01-07.bilivideo.com","cn-gdst-cm-01-10.bilivideo.com","cn-gdst-cm-01-12.bilivideo.com","cn-gdst-cm-01-15.bilivideo.com","cn-gdst-cm-01-17.bilivideo.com","upos-sz-302kodo.bilivideo.com","upos-sz-dynqn.bilivideo.com","upos-sz-estgcos.bilivideo.com","upos-sz-estghw.bilivideo.com","upos-sz-mirroralibstar1.bilivideo.com","upos-sz-mirrorbd.bilivideo.com","upos-sz-mirrorcf1ov.bilivideo.com","upos-sz-mirrorcosbstar.bilivideo.com","upos-sz-mirrorcosdisp.bilivideo.com","upos-sz-mirrorctos.bilivideo.com","upos-sz-mirrorhwdisp.bilivideo.com","cn-fjfz-fx-01-01.bilivideo.com","cn-fjfz-fx-01-02.bilivideo.com","cn-fjfz-fx-01-03.bilivideo.com","cn-fjfz-fx-01-04.bilivideo.com","cn-fjfz-fx-01-05.bilivideo.com","cn-fjfz-fx-01-06.bilivideo.com","cn-fjqz-cm-01-01.bilivideo.com","cn-fjqz-cm-01-02.bilivideo.com","cn-fjqz-cm-01-03.bilivideo.com","cn-fjqz-cm-01-04.bilivideo.com","cn-fjqz-cm-01-05.bilivideo.com","cn-fjqz-cm-01-06.bilivideo.com","cn-fjqz-cm-01-07.bilivideo.com","cn-fjqz-cm-01-08.bilivideo.com","cn-hblf-ct-01-06.bilivideo.com","cn-hbsjz-cm-02-02.bilivideo.com","cn-hbsjz-cm-02-03.bilivideo.com","cn-hbsjz-cm-02-04.bilivideo.com","cn-hbsjz-cm-02-05.bilivideo.com","cn-hbsjz-cm-02-07.bilivideo.com","cn-hbsjz-cm-02-08.bilivideo.com","cn-hbsjz-cm-02-10.bilivideo.com","cn-hbsjz-cm-02-11.bilivideo.com","cn-hbsjz-cm-02-12.bilivideo.com","cn-hbsjz-cm-02-13.bilivideo.com","cn-hbsjz-cm-02-14.bilivideo.com","cn-hljheb-cm-01-01.bilivideo.com","cn-hljheb-cm-01-03.bilivideo.com","cn-hljheb-ct-01-02.bilivideo.com","cn-hljheb-ct-01-03.bilivideo.com","cn-hljheb-ct-01-04.bilivideo.com","cn-hljheb-ct-01-07.bilivideo.com","cn-hnzz-cm-01-01.bilivideo.com","cn-hnzz-cm-01-02.bilivideo.com","cn-hnzz-cm-01-03.bilivideo.com","cn-hnzz-cm-01-04.bilivideo.com","cn-hnzz-cm-01-05.bilivideo.com","cn-hnzz-cm-01-06.bilivideo.com","cn-hnzz-cm-01-09.bilivideo.com","cn-hnzz-cm-01-11.bilivideo.com","cn-hnzz-fx-01-01.bilivideo.com","cn-hnzz-fx-01-08.bilivideo.com","cn-hbwh-cm-01-01.bilivideo.com","cn-hbwh-cm-01-02.bilivideo.com","cn-hbwh-cm-01-04.bilivideo.com","cn-hbwh-cm-01-05.bilivideo.com","cn-hbwh-cm-01-06.bilivideo.com","cn-hbwh-cm-01-08.bilivideo.com","cn-hbwh-cm-01-09.bilivideo.com","cn-hbwh-cm-01-10.bilivideo.com","cn-hbwh-cm-01-12.bilivideo.com","cn-hbwh-cm-01-13.bilivideo.com","cn-hbwh-cm-01-17.bilivideo.com","cn-hbwh-cm-01-19.bilivideo.com","cn-hbwh-fx-01-01.bilivideo.com","cn-hbwh-fx-01-02.bilivideo.com","cn-hbwh-fx-01-12.bilivideo.com","cn-hbwh-fx-01-13.bilivideo.com","cn-hbyc-ct-02-02.bilivideo.com","cn-hbyc-ct-02-04.bilivideo.com","cn-hbyc-ct-02-06.bilivideo.com","cn-hbyc-ct-02-10.bilivideo.com","cn-hbyc-ct-02-11.bilivideo.com","cn-hbyc-ct-02-12.bilivideo.com","cn-hbyc-ct-02-19.bilivideo.com","cn-hbyc-ct-02-23.bilivideo.com","cn-hncs-cm-03-04.bilivideo.com","cn-hncs-cm-03-09.bilivideo.com","cn-hncs-cm-03-11.bilivideo.com","cn-hncs-cm-03-12.bilivideo.com","cn-hncs-cu-01-01.bilivideo.com","cn-hncs-cu-01-02.bilivideo.com","cn-hncs-cu-01-03.bilivideo.com","cn-hncs-cu-01-06.bilivideo.com","cn-hncs-cu-v-01.bilivideo.com","cn-hncs-cu-v-03.bilivideo.com","cn-hncs-fx-01-01.bilivideo.com","cn-jsnj-fx-02-05.bilivideo.com","cn-jsnj-fx-02-07.bilivideo.com","cn-jsnj-fx-02-10.bilivideo.com","cn-jsnj-gd-01-02.bilivideo.com","cn-jssz-cm-02-07.bilivideo.com","cn-jssz-cm-02-08.bilivideo.com","cn-jssz-cm-02-18.bilivideo.com","cn-jssz-cm-02-20.bilivideo.com","cn-jssz-cm-02-25.bilivideo.com","cn-jssz-cm-02-31.bilivideo.com","cn-jssz-cm-02-34.bilivideo.com","cn-jssz-cm-02-35.bilivideo.com","cn-jssz-cm-02-40.bilivideo.com","cn-jssz-cm-02-42.bilivideo.com","cn-jxjj-ct-01-01.bilivideo.com","cn-jxjj-ct-01-02.bilivideo.com","cn-jxjj-ct-01-05.bilivideo.com","cn-jxjj-ct-01-14.bilivideo.com","cn-jxnc-cm-01-04.bilivideo.com","cn-jxnc-cm-01-09.bilivideo.com","cn-jxnc-cm-01-12.bilivideo.com","cn-jxnc-cm-01-19.bilivideo.com","cn-jxnc-cm-01-42.bilivideo.com","cn-lndl-ct-01-01.bilivideo.com","cn-lndl-ct-01-04.bilivideo.com","cn-lnsy-cm-01-01.bilivideo.com","cn-lnsy-cm-01-03.bilivideo.com","cn-lnsy-cm-01-04.bilivideo.com","cn-lnsy-cm-01-05.bilivideo.com","cn-lnsy-cm-01-06.bilivideo.com","cn-lnsy-cu-01-03.bilivideo.com","cn-lnsy-cu-01-06.bilivideo.com","cn-nmghhht-cm-01-11.bilivideo.com","cn-nmghhht-cu-01-01.bilivideo.com","cn-nmghhht-cu-01-08.bilivideo.com","cn-nmghhht-cu-01-09.bilivideo.com","cn-nmghhht-cu-01-10.bilivideo.com","cn-nmghhht-cu-01-12.bilivideo.com","cn-nmghhht-cu-01-15.bilivideo.com","cn-sdjn-cm-02-01.bilivideo.com","cn-sdjn-cm-02-02.bilivideo.com","cn-sdjn-cm-02-03.bilivideo.com","cn-sdjn-cm-02-04.bilivideo.com","cn-sdjn-cm-02-06.bilivideo.com","cn-sdjn-cm-02-10.bilivideo.com","cn-sdjn-fx-01-01.bilivideo.com","cn-sdjn-fx-01-02.bilivideo.com","cn-sdqd-ccc-01-01.bilivideo.com","cn-sdqd-cu-01-01.bilivideo.com","cn-sdqd-cu-01-08.bilivideo.com","cn-sdqd-cu-01-09.bilivideo.com","cn-sdqd-cu-01-11.bilivideo.com","cn-sdqd-cu-01-16.bilivideo.com","cn-sdqd-cu-01-17.bilivideo.com","cn-sdqd-cu-01-21.bilivideo.com","cn-sdqd-cu-01-22.bilivideo.com","cn-sdqd-cu-01-23.bilivideo.com","cn-sdqd-cu-01-24.bilivideo.com","cn-sdqd-cu-01-25.bilivideo.com","cn-sxty-cm-02-04.bilivideo.com","cn-sxty-cm-02-09.bilivideo.com","cn-sxty-cm-02-10.bilivideo.com","cn-sxty-cu-03-01.bilivideo.com","cn-sxty-cu-03-02.bilivideo.com","cn-sxty-cu-03-03.bilivideo.com","cn-sxty-cu-03-04.bilivideo.com","cn-sxty-cu-03-05.bilivideo.com","cn-sxty-cu-03-06.bilivideo.com","cn-sxty-cu-03-08.bilivideo.com","cn-sxxa-cm-01-01.bilivideo.com","cn-sxxa-cm-01-02.bilivideo.com","cn-sxxa-cm-01-04.bilivideo.com","cn-sxxa-cm-01-09.bilivideo.com","cn-sxxa-cm-01-12.bilivideo.com","cn-sxxa-ct-03-02.bilivideo.com","cn-sxxa-ct-03-03.bilivideo.com","cn-sxxa-ct-03-04.bilivideo.com","cn-sxxa-cu-02-01.bilivideo.com","cn-sxxa-cu-02-02.bilivideo.com","cn-sccd-cm-03-02.bilivideo.com","cn-sccd-cm-03-05.bilivideo.com","cn-sccd-ct-01-02.bilivideo.com","cn-sccd-ct-01-08.bilivideo.com","cn-sccd-ct-01-10.bilivideo.com","cn-sccd-ct-01-17.bilivideo.com","cn-sccd-ct-01-18.bilivideo.com","cn-sccd-ct-01-19.bilivideo.com","cn-sccd-ct-01-20.bilivideo.com","cn-sccd-ct-01-21.bilivideo.com","cn-sccd-ct-01-22.bilivideo.com","cn-sccd-ct-01-23.bilivideo.com","cn-sccd-ct-01-24.bilivideo.com","cn-sccd-ct-01-25.bilivideo.com","cn-sccd-ct-01-26.bilivideo.com","cn-sccd-ct-01-27.bilivideo.com","cn-sccd-ct-01-29.bilivideo.com","cn-sccd-cu-01-02.bilivideo.com","cn-sccd-cu-01-03.bilivideo.com","cn-sccd-cu-01-04.bilivideo.com","cn-sccd-cu-01-05.bilivideo.com","cn-sccd-cu-01-06.bilivideo.com","cn-sccd-cu-01-07.bilivideo.com","cn-sccd-cu-01-09.bilivideo.com","cn-sccd-fx-01-01.bilivideo.com","cn-sccd-fx-01-06.bilivideo.com","cn-scdy-ct-01-05.bilivideo.com","cn-cq-cm-01-01.bilivideo.com","cn-cq-cm-01-02.bilivideo.com","cn-cq-cm-01-04.bilivideo.com","cn-cq-ct-01-05.bilivideo.com","cn-cq-ct-01-16.bilivideo.com","cn-cq-ct-01-20.bilivideo.com","cn-cq-ct-01-24.bilivideo.com","cn-tj-cm-02-01.bilivideo.com","cn-tj-cm-02-02.bilivideo.com","cn-tj-cm-02-04.bilivideo.com","cn-tj-cm-02-05.bilivideo.com","cn-tj-cm-02-06.bilivideo.com","cn-tj-cm-02-07.bilivideo.com","cn-tj-cu-01-02.bilivideo.com","cn-tj-cu-01-03.bilivideo.com","cn-tj-cu-01-04.bilivideo.com","cn-tj-cu-01-05.bilivideo.com","cn-tj-cu-01-06.bilivideo.com","cn-tj-cu-01-07.bilivideo.com","cn-tj-cu-01-09.bilivideo.com","cn-tj-cu-01-10.bilivideo.com","cn-tj-cu-01-11.bilivideo.com","cn-tj-cu-01-12.bilivideo.com","cn-tj-cu-01-13.bilivideo.com","cn-xj-cm-02-01.bilivideo.com","cn-xj-cm-02-03.bilivideo.com","cn-xj-cm-02-04.bilivideo.com","cn-xj-cm-02-06.bilivideo.com","cn-xj-ct-01-01.bilivideo.com","cn-xj-ct-01-02.bilivideo.com","cn-xj-ct-01-03.bilivideo.com","cn-xj-ct-01-04.bilivideo.com","cn-xj-ct-01-05.bilivideo.com","cn-xj-ct-02-02.bilivideo.com","cn-zjhz-cm-01-01.bilivideo.com","cn-zjhz-cm-01-04.bilivideo.com","cn-zjhz-cm-01-07.bilivideo.com","cn-zjhz-cm-01-12.bilivideo.com","cn-zjhz-cm-01-17.bilivideo.com","cn-zjhz-cu-01-01.bilivideo.com","cn-zjhz-cu-01-02.bilivideo.com","cn-zjhz-cu-01-05.bilivideo.com","cn-zjhz-cu-v-02.bilivideo.com","cn-zjhz3-wasu-bcache-05.bilivideo.com","cn-zjhz3-wasu-bcache-11.bilivideo.com","cn-zjhz3-wasu-bcache-15.bilivideo.com","cn-zjhz3-wasu-bcache-20.bilivideo.com","cn-zjjh-ct-04-03.bilivideo.com","cn-zjjh-ct-04-06.bilivideo.com","cn-zjjh-ct-04-12.bilivideo.com","cn-zjjh-ct-04-13.bilivideo.com","cn-zjjh-ct-04-14.bilivideo.com","cn-zjjh-ct-04-15.bilivideo.com","cn-zjjh-ct-04-16.bilivideo.com","cn-zjjh-ct-04-24.bilivideo.com","cn-zjjh-ct-04-26.bilivideo.com","cn-zjjh-ct-04-27.bilivideo.com","cn-zjjh-ct-04-28.bilivideo.com","cn-zjjh-ct-04-29.bilivideo.com","cn-zjjh-ct-04-30.bilivideo.com","cn-zjjh-ct-04-33.bilivideo.com","cn-zjjh-ct-04-34.bilivideo.com","c0--cn-gotcha01.bilivideo.com","d0--cn-gotcha09.bilivideo.com","d1--cn-gotcha04b.bilivideo.com","d1--cn-gotcha07b.bilivideo.com","d1--cn-gotcha101.bilivideo.com","d1--cn-gotcha102.bilivideo.com","d1--cn-gotcha204-1.bilivideo.com","d1--cn-gotcha204-3.bilivideo.com","d1--cn-gotcha204-4.bilivideo.com","d1--cn-gotcha207.bilivideo.com","d1--cn-gotcha208b.bilivideo.com","d1--cn-gotcha211.bilivideo.com","d1--cn-gotcha308.bilivideo.com","d1--ov-gotcha01.bilivideo.com","d1--ov-gotcha03.bilivideo.com","d1--ov-gotcha207.bilivideo.com","d1--ov-gotcha207b.bilivideo.com","d1--ov-gotcha208.bilivideo.com","d1--ov-gotcha209.bilivideo.com","d1--ov-gotcha210.bilivideo.com","d1--p1--cn-gotcha04.bilivideo.com","d1--tf-gotcha04.bilivideo.com","cn-hk-eq-01-01.bilivideo.com","cn-hk-eq-01-03.bilivideo.com","cn-hk-eq-01-09.bilivideo.com","cn-hk-eq-01-10.bilivideo.com","cn-hk-eq-01-12.bilivideo.com","cn-hk-eq-01-13.bilivideo.com","cn-hk-eq-01-14.bilivideo.com","cn-hk-eq-bcache-13.bilivideo.com","upos-hz-mirrorakam.akamaized.net","upos-sz-mirror08h.bilivideo.com","upos-sz-mirroraliov.bilivideo.com","upos-sz-mirrorcosov.bilivideo.com",tag=大陆 · PCDN 备用节点,desc=4480 端口的请求优先使用 xy_usource。没有该参数时才使用此节点。
+Host.MCDN = select,"proxy-tf-all-ws.bilivideo.com",tag=大陆 · MCDN 转发,desc=专用转发服务。普通视频节点不适用于此接口。
+Storage = select,"Argument","PersistentStore","database",tag=配置来源,desc=要使用上方的 CCB 列表请选 Argument。BoxJS 使用原版配置。
+LogLevel = select,"WARN","OFF","ERROR","INFO","DEBUG","ALL",tag=日志等级,desc=默认 WARN。排查问题时可临时选择 INFO。
+
+[General]
+force-http-engine-hosts = upos-sz-mirror*.bilivideo.com:80, cn-hk-eq-*.bilivideo.com:80, upos-*-mirrorakam.akamaized.net:80, *:4480, *:4483, *:8000, *:8082, *:9102
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/((?:upos-sz-mirror[a-z0-9-]*(?:ov|bstar1)|cn-hk-eq-[a-z0-9-]+)\.bilivideo\.com|upos-(?:hz|sz|bstar1)-mirrorakam\.akamaized\.net):4483\/upgcxcode\// as mediaSrc then url.replace("https://${mediaSrc.1}/upgcxcode/") | request.header.set("Host", "${mediaSrc.1}")
+response if ${url} ~= /^https:\/\/(?:biliverse\.github\.io|app\.bilibili\.com)\/api\/Redirect(?:\?.*)?$/ then response.body.mock_file("json", "https://github.com/Biliverse/Redirect/releases/download/v0.2.25/BiliBili.Redirect.boxjs.json", 200) | response.header.set("X-PreferencePanes-Version", "0.2.25") | response.header.set("Cache-Control", "no-store")
+
+[Script]
+http-request ^https?:\/\/[a-zA-Z0-9.-]+\.bilivideo\.com(?::(?:80|443|4483))?\/upgcxcode\/ script-path=https://github.com/Biliverse/Redirect/releases/download/v0.2.25/request.bundle.js, tag=📺 BiliBili.Redirect.CDN.upgcxcode.m4s, argument=[{Host.OverseaVideo},{Host.BStar},{Host.PCDN},{Host.MCDN},{Storage},{LogLevel}]
+http-request ^https?:\/\/[adbcefxy0-9]+\.mcdn\.bilivideo\.cn(?::(?:8000|8082))?\/v1\/resource\/ script-path=https://github.com/Biliverse/Redirect/releases/download/v0.2.25/request.bundle.js, tag=📺 BiliBili.Redirect.MCDN.v1.resource.m4s, argument=[{Host.OverseaVideo},{Host.BStar},{Host.PCDN},{Host.MCDN},{Storage},{LogLevel}]
+http-request ^https?:\/\/[adbcefxy0-9]+\.mcdn\.bilivideo\.cn(?::(?:4483|9102))?\/upgcxcode\/ script-path=https://github.com/Biliverse/Redirect/releases/download/v0.2.25/request.bundle.js, tag=📺 BiliBili.Redirect.MCDN.upgcxcode.m4s, argument=[{Host.OverseaVideo},{Host.BStar},{Host.PCDN},{Host.MCDN},{Storage},{LogLevel}]
+http-request ^https?:\/\/[^\/?#@]+:4480\/upgcxcode\/ script-path=https://github.com/Biliverse/Redirect/releases/download/v0.2.25/request.bundle.js, tag=📺 BiliBili.Redirect.PCDN.upgcxcode.m4s, argument=[{Host.OverseaVideo},{Host.BStar},{Host.PCDN},{Host.MCDN},{Storage},{LogLevel}]
+http-request ^https?:\/\/upos-hz-mirrorakam\.akamaized\.net(?::(?:80|443|4483))?\/upgcxcode\/ script-path=https://github.com/Biliverse/Redirect/releases/download/v0.2.25/request.bundle.js, tag=📺 BiliBili.Redirect.Akamaized.hz.upgcxcode.m4s, argument=[{Host.OverseaVideo},{Host.BStar},{Host.PCDN},{Host.MCDN},{Storage},{LogLevel}]
+http-request ^https?:\/\/upos-sz-mirrorakam\.akamaized\.net(?::(?:80|443|4483))?\/upgcxcode\/ script-path=https://github.com/Biliverse/Redirect/releases/download/v0.2.25/request.bundle.js, tag=📺 BiliBili.Redirect.Akamaized.sz.upgcxcode.m4s, argument=[{Host.OverseaVideo},{Host.BStar},{Host.PCDN},{Host.MCDN},{Storage},{LogLevel}]
+http-request ^https?:\/\/upos-bstar1-mirrorakam\.akamaized\.net(?::(?:80|443|4483))?\/upgcxcode\/ script-path=https://github.com/Biliverse/Redirect/releases/download/v0.2.25/request.bundle.js, tag=📺 BiliBili.Redirect.Akamaized.bstar1.upgcxcode.m4s, argument=[{Host.OverseaVideo},{Host.BStar},{Host.PCDN},{Host.MCDN},{Storage},{LogLevel}]
+
+[MITM]
+hostname = biliverse.github.io, *.mcdn.bilivideo.cn, upos-sz-mirror*.bilivideo.com, cn-hk-eq-*.bilivideo.com, upos-*-mirrorakam.akamaized.net, app.bilibili.com
+
+# 节点快照 / Node snapshot: 2026-12-23 · CCB 2.1.0 · https://github.com/Kanda-Akihito-Kun/ccb
+# https://kanda-akihito-kun.github.io/ccb/api/region.json
+# https://kanda-akihito-kun.github.io/ccb/api/cdn.json
+#
+# 节点索引 / Node index: cm 移动 · ct 电信 · cu 联通
+# 北京 (5)  bj
+# 上海 (9)  sh
+# 广东 (55)  gddg · gdfs · gdgz · gdst
+# 深圳 (12)  upos-sz-302kodo · upos-sz-dynqn · upos-sz-estgcos · upos-sz-estghw · upos-sz-mirror08c · upos-sz-mirroralibstar1 · upos-sz-mirrorbd · upos-sz-mirrorcf1ov · upos-sz-mirrorcosbstar · upos-sz-mirrorcosdisp · upos-sz-mirrorctos · upos-sz-mirrorhwdisp
+# 福建 (14)  fjfz · fjqz
+# 河北 (12)  hblf · hbsjz
+# 黑省 (6)  hljheb
+# 河南 (10)  hnzz
+# 湖北 (24)  hbwh · hbyc
+# 湖南 (11)  hncs
+# 江苏 (14)  jsnj · jssz
+# 江西 (9)  jxjj · jxnc
+# 辽宁 (9)  lndl · lnsy
+# 内蒙 (7)  nmghhht
+# 山东 (20)  sdjn · sdqd
+# 山西 (10)  sxty
+# 陕西 (10)  sxxa
+# 四川 (27)  sccd · scdy
+# 重庆 (7)  cq
+# 天津 (17)  tj
+# 新疆 (10)  xj
+# 浙江 (28)  zjhz · zjhz3 · zjjh
+# 外建 (22)  gotcha
+# 香港 (8)  hk
+# 海外 (4)  upos-hz-mirrorakam · upos-sz-mirror08h · upos-sz-mirroraliov · upos-sz-mirrorcosov
+#
+# MIT License
+#
+# Copyright (c) 2025 鼠鼠今天吃嘉然
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+#
+#
+# Biliverse Redirect v0.2.25 · VirgilClyne
+# https://github.com/Biliverse/Redirect/tree/v0.2.25
+#                                  Apache License
+#                            Version 2.0, January 2004
+#                         http://www.apache.org/licenses/
+#
+#    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+#
+#    1. Definitions.
+#
+#       "License" shall mean the terms and conditions for use, reproduction,
+#       and distribution as defined by Sections 1 through 9 of this document.
+#
+#       "Licensor" shall mean the copyright owner or entity authorized by
+#       the copyright owner that is granting the License.
+#
+#       "Legal Entity" shall mean the union of the acting entity and all
+#       other entities that control, are controlled by, or are under common
+#       control with that entity. For the purposes of this definition,
+#       "control" means (i) the power, direct or indirect, to cause the
+#       direction or management of such entity, whether by contract or
+#       otherwise, or (ii) ownership of fifty percent (50%) or more of the
+#       outstanding shares, or (iii) beneficial ownership of such entity.
+#
+#       "You" (or "Your") shall mean an individual or Legal Entity
+#       exercising permissions granted by this License.
+#
+#       "Source" form shall mean the preferred form for making modifications,
+#       including but not limited to software source code, documentation
+#       source, and configuration files.
+#
+#       "Object" form shall mean any form resulting from mechanical
+#       transformation or translation of a Source form, including but
+#       not limited to compiled object code, generated documentation,
+#       and conversions to other media types.
+#
+#       "Work" shall mean the work of authorship, whether in Source or
+#       Object form, made available under the License, as indicated by a
+#       copyright notice that is included in or attached to the work
+#       (an example is provided in the Appendix below).
+#
+#       "Derivative Works" shall mean any work, whether in Source or Object
+#       form, that is based on (or derived from) the Work and for which the
+#       editorial revisions, annotations, elaborations, or other modifications
+#       represent, as a whole, an original work of authorship. For the purposes
+#       of this License, Derivative Works shall not include works that remain
+#       separable from, or merely link (or bind by name) to the interfaces of,
+#       the Work and Derivative Works thereof.
+#
+#       "Contribution" shall mean any work of authorship, including
+#       the original version of the Work and any modifications or additions
+#       to that Work or Derivative Works thereof, that is intentionally
+#       submitted to Licensor for inclusion in the Work by the copyright owner
+#       or by an individual or Legal Entity authorized to submit on behalf of
+#       the copyright owner. For the purposes of this definition, "submitted"
+#       means any form of electronic, verbal, or written communication sent
+#       to the Licensor or its representatives, including but not limited to
+#       communication on electronic mailing lists, source code control systems,
+#       and issue tracking systems that are managed by, or on behalf of, the
+#       Licensor for the purpose of discussing and improving the Work, but
+#       excluding communication that is conspicuously marked or otherwise
+#       designated in writing by the copyright owner as "Not a Contribution."
+#
+#       "Contributor" shall mean Licensor and any individual or Legal Entity
+#       on behalf of whom a Contribution has been received by Licensor and
+#       subsequently incorporated within the Work.
+#
+#    2. Grant of Copyright License. Subject to the terms and conditions of
+#       this License, each Contributor hereby grants to You a perpetual,
+#       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+#       copyright license to reproduce, prepare Derivative Works of,
+#       publicly display, publicly perform, sublicense, and distribute the
+#       Work and such Derivative Works in Source or Object form.
+#
+#    3. Grant of Patent License. Subject to the terms and conditions of
+#       this License, each Contributor hereby grants to You a perpetual,
+#       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+#       (except as stated in this section) patent license to make, have made,
+#       use, offer to sell, sell, import, and otherwise transfer the Work,
+#       where such license applies only to those patent claims licensable
+#       by such Contributor that are necessarily infringed by their
+#       Contribution(s) alone or by combination of their Contribution(s)
+#       with the Work to which such Contribution(s) was submitted. If You
+#       institute patent litigation against any entity (including a
+#       cross-claim or counterclaim in a lawsuit) alleging that the Work
+#       or a Contribution incorporated within the Work constitutes direct
+#       or contributory patent infringement, then any patent licenses
+#       granted to You under this License for that Work shall terminate
+#       as of the date such litigation is filed.
+#
+#    4. Redistribution. You may reproduce and distribute copies of the
+#       Work or Derivative Works thereof in any medium, with or without
+#       modifications, and in Source or Object form, provided that You
+#       meet the following conditions:
+#
+#       (a) You must give any other recipients of the Work or
+#           Derivative Works a copy of this License; and
+#
+#       (b) You must cause any modified files to carry prominent notices
+#           stating that You changed the files; and
+#
+#       (c) You must retain, in the Source form of any Derivative Works
+#           that You distribute, all copyright, patent, trademark, and
+#           attribution notices from the Source form of the Work,
+#           excluding those notices that do not pertain to any part of
+#           the Derivative Works; and
+#
+#       (d) If the Work includes a "NOTICE" text file as part of its
+#           distribution, then any Derivative Works that You distribute must
+#           include a readable copy of the attribution notices contained
+#           within such NOTICE file, excluding those notices that do not
+#           pertain to any part of the Derivative Works, in at least one
+#           of the following places: within a NOTICE text file distributed
+#           as part of the Derivative Works; within the Source form or
+#           documentation, if provided along with the Derivative Works; or,
+#           within a display generated by the Derivative Works, if and
+#           wherever such third-party notices normally appear. The contents
+#           of the NOTICE file are for informational purposes only and
+#           do not modify the License. You may add Your own attribution
+#           notices within Derivative Works that You distribute, alongside
+#           or as an addendum to the NOTICE text from the Work, provided
+#           that such additional attribution notices cannot be construed
+#           as modifying the License.
+#
+#       You may add Your own copyright statement to Your modifications and
+#       may provide additional or different license terms and conditions
+#       for use, reproduction, or distribution of Your modifications, or
+#       for any such Derivative Works as a whole, provided Your use,
+#       reproduction, and distribution of the Work otherwise complies with
+#       the conditions stated in this License.
+#
+#    5. Submission of Contributions. Unless You explicitly state otherwise,
+#       any Contribution intentionally submitted for inclusion in the Work
+#       by You to the Licensor shall be under the terms and conditions of
+#       this License, without any additional terms or conditions.
+#       Notwithstanding the above, nothing herein shall supersede or modify
+#       the terms of any separate license agreement you may have executed
+#       with Licensor regarding such Contributions.
+#
+#    6. Trademarks. This License does not grant permission to use the trade
+#       names, trademarks, service marks, or product names of the Licensor,
+#       except as required for reasonable and customary use in describing the
+#       origin of the Work and reproducing the content of the NOTICE file.
+#
+#    7. Disclaimer of Warranty. Unless required by applicable law or
+#       agreed to in writing, Licensor provides the Work (and each
+#       Contributor provides its Contributions) on an "AS IS" BASIS,
+#       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+#       implied, including, without limitation, any warranties or conditions
+#       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+#       PARTICULAR PURPOSE. You are solely responsible for determining the
+#       appropriateness of using or redistributing the Work and assume any
+#       risks associated with Your exercise of permissions under this License.
+#
+#    8. Limitation of Liability. In no event and under no legal theory,
+#       whether in tort (including negligence), contract, or otherwise,
+#       unless required by applicable law (such as deliberate and grossly
+#       negligent acts) or agreed to in writing, shall any Contributor be
+#       liable to You for damages, including any direct, indirect, special,
+#       incidental, or consequential damages of any character arising as a
+#       result of this License or out of the use or inability to use the
+#       Work (including but not limited to damages for loss of goodwill,
+#       work stoppage, computer failure or malfunction, or any and all
+#       other commercial damages or losses), even if such Contributor
+#       has been advised of the possibility of such damages.
+#
+#    9. Accepting Warranty or Additional Liability. While redistributing
+#       the Work or Derivative Works thereof, You may choose to offer,
+#       and charge a fee for, acceptance of support, warranty, indemnity,
+#       or other liability obligations and/or rights consistent with this
+#       License. However, in accepting such obligations, You may act only
+#       on Your own behalf and on Your sole responsibility, not on behalf
+#       of any other Contributor, and only if You agree to indemnify,
+#       defend, and hold each Contributor harmless for any liability
+#       incurred by, or claims asserted against, such Contributor by reason
+#       of your accepting any such warranty or additional liability.
+#
+#    END OF TERMS AND CONDITIONS
+#
+#    APPENDIX: How to apply the Apache License to your work.
+#
+#       To apply the Apache License to your work, attach the following
+#       boilerplate notice, with the fields enclosed by brackets "[]"
+#       replaced with your own identifying information. (Don't include
+#       the brackets!)  The text should be enclosed in the appropriate
+#       comment syntax for the file format. We also recommend that a
+#       file or class name and description of purpose be included on the
+#       same "printed page" as the copyright notice for easier
+#       identification within third-party archives.
+#
+#    Copyright [yyyy] [name of copyright owner]
+#
+#    Licensed under the Apache License, Version 2.0 (the "License");
+#    you may not use this file except in compliance with the License.
+#    You may obtain a copy of the License at
+#
+#        http://www.apache.org/licenses/LICENSE-2.0
+#
+#    Unless required by applicable law or agreed to in writing, software
+#    distributed under the License is distributed on an "AS IS" BASIS,
+#    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+#    See the License for the specific language governing permissions and
+#    limitations under the License.
