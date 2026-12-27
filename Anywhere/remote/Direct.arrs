@@ -1,0 +1,23 @@
+name = Direct
+routing = 1
+2, bilivideo.com
+2, akamaized.net
+2, hdslb.com
+2, szbdyd.com
+2, lf127.net
+2, hls3-akm.douyucdn.cn
+2, hlsa-akm.douyucdn.cn
+2, hls1a-akm.douyucdn.cn
+2, hls3a-akm.douyucdn.cn
+2, vplay1a.douyucdn.cn
+2, vplay3a.douyucdn.cn
+2, ws-tct.douyucdn.cn
+2, akm-tct.douyucdn.cn
+2, tx2play1.douyucdn.cn
+2, tc-tct1.douyucdn.cn
+2, wsproxy.douyu.com
+2, danmuproxy.douyu.com
+2, img.douyucdn.cn
+2, y.qq.com
+2, china-img.soulapp.cn
+2, img.soulapp.cn

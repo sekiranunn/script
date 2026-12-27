@@ -1,0 +1,14 @@
+name = Apple Non-China CDN
+routing = 0
+2, pay.apple.com
+2, hls.itunes.apple.com
+2, hls-amt.itunes.apple.com
+2, audio-ssl.itunes.apple.com
+2, cdn-apple.com
+2, cdn.apple-cloudkit.com
+2, devimages-cdn.apple.com
+2, devstreaming-cdn.apple.com
+2, js-cdn.music.apple.com
+2, docs-assets.developer.apple.com
+2, apple-dns.net
+2, ocsp.apple.com

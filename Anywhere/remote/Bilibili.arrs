@@ -1,0 +1,6 @@
+name = Bilibili
+routing = 0
+2, biliapi.net
+2, biliapi.com
+2, bilibili.com
+0, 203.107.1.0/24

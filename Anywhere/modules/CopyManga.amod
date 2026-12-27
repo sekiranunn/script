@@ -1,0 +1,12 @@
+[Module]
+name = CopyManga
+description = User-Agent rewrites for MangaFunB subdomains and api.copy4000.com.
+
+[MITM]
+name = CopyManga
+hostname = api.copy4000.com, mangafunb.fun
+[Rule]
+0, 2, (?i)^https://(?:[a-z0-9-]+\.)+mangafunb\.fun/, user-agent
+0, 1, (?i)^https://(?:[a-z0-9-]+\.)+mangafunb\.fun/, user-agent, "duoTuoCartoon/3.3.2 (iPhone; iOS 18.4; Scale/3.00)"
+0, 2, (?i)^https://api\.copy4000\.com/, user-agent
+0, 1, (?i)^https://api\.copy4000\.com/, user-agent, "duoTuoCartoon/3.3.2 (iPhone; iOS 18.4; Scale/3.00) iDOKit/1.0.0 RSSX/1.0.0"
