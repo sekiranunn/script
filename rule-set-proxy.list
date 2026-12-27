@@ -173,3 +173,5 @@ DOMAIN-SUFFIX,soulapp.cn
 DOMAIN,druidv6.if.qidian.com
 DOMAIN,ptlogin6.qidian.com
 DOMAIN,api.wmpvp.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,deepseek.com
